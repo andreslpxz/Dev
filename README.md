@@ -1,4 +1,4 @@
-# Elite SWE Agent (Devin Clone)
+# Elite SWE Agent
 
 This project is a modular, production-ready autonomous software engineering agent architecture.
 
